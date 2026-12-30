@@ -118,8 +118,8 @@ def validate_bookings(mpo_path, rates_path, clean_path, exceptions_path):
 
 if __name__ == "__main__":
     validate_bookings(
-        "data/sample_mpo.csv",
-        "data/master_rates.csv",
+        "mpo_booking_sample_data.csv",
+        "master_data.csv",
         "outputs/clean_mpo.csv",
         "outputs/exceptions_report.csv",
     )
